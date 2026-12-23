@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> **本仓库已停止维护。** 它已并入 [CompactWise](https://github.com/w21180239/compact-wise)，一个插件支持 Claude Code、DeepSeek Harness 和 Pi。迁移步骤见[迁移指南](https://github.com/w21180239/compact-wise/blob/main/docs/zh-cn/MIGRATION.md)。
+
 # pi-self-compact
 
 **Pi Coding Agent 版 self-compact：插件决定什么时候问，模型决定要不要压。**
